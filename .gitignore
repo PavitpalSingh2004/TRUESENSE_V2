@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated measurement logs
+Code/TRUESENSE_V2_GUI/logs/
+
+# KiCad generated files
+.history/
+*.lck
+_restore_backup_*/
+
+# ESP-IDF generated build output
+build/
